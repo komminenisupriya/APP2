@@ -1,0 +1,1 @@
+npm init -y npm install express mongodb dotenv PORT=3000 MONGO_URI=mongodb://localhost:27017 DB_NAME=srm 
